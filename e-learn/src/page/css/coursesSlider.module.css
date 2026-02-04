@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.SliderContainer1{
+    display: flex;
+    width: 100%;
+    height: 550px;
+}
+.carousel1{
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+ .card1{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.SliderContainer1 img{
+    width: 100%;
+    height: 540px;
+    object-fit: cover;
+    
+}
+.cardOverlay1{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    z-index: 1111;
+    background-color: rgba(0, 0, 0, 0.438);
+}
+.cardOverlay1 h3:nth-child(1){
+    font-style: oblique;
+    font-size: 50px;
+    margin-top: -50px;
+    padding: 0 0px 0px 120px;
+
+}
+
+.SliderContainer1 .message{
+    width: 450px;
+    margin-top: 30px;
+    padding: 0 0px 0px 120px;
+    color: #ABABAB;
+    font-size: larger;
+}
+
+.cardOverlay1 p{
+    font-size: medium;
+    padding: 0 0px 0px 120px;
+    color: rgba(255, 255, 255, 0.875);
+}

@@ -1,0 +1,426 @@
+*{
+    padding: 0;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.Toastify__toast-container {
+  z-index: 999999; 
+}
+
+
+  /* NAVBAR  */
+.navContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    background-color: white;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+.logo h1{
+    padding: 0;
+   text-decoration: none;     
+  
+}
+.logo h1 a {
+  text-decoration: none;  
+  color: black;           
+}
+
+.logo h1 a:hover {
+  color: black;         
+}
+
+.logo h1 a:focus {
+  color: black;          
+  outline: none;          
+}
+
+.logo h1 a:active {
+      color: black;
+}
+.navContainer .logo h1{
+    position: relative;
+    left: 50px;
+    width: 150px;
+    height: 50px;
+    margin-top: 10px;
+    border-radius: 8px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+
+
+.navContainer .menuBlock{
+    width: 85%;
+}
+
+.navContainer .menuBlock ol{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+    list-style-type: none;
+}
+
+.navContainer .menuBlock ol li a{
+    color: rgba(0, 0, 0, 0.777);
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 1.5rem;
+}
+.menuBlock li a:hover {
+  scale: 1.5;
+}
+
+
+ /* FOOTER */
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.footerContainer{
+    height: 300px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.911);
+    bottom: 0;
+    left: 0;
+    margin-top:50px ;
+    display: flex;
+    align-items: end;
+}
+
+.footerContainer .main{
+    height: 100px;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background-color:black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#fname{
+    margin-left:30px;
+    width: 50%;
+    color: white;
+}
+#fname h1{
+    display: inline-block;
+    padding: 8px;
+}
+#fname p{
+    padding-left: 12px;
+}
+.main .SocialMediaLinks{
+    width: 40%;
+    display: inline-block;
+}
+.main .SocialMediaLinks ul{
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    padding-right: 120px;
+}
+.main .SocialMediaLinks ul li {
+    padding: 10px;
+    font-size: xx-large;
+}
+
+
+/* REGISTER */
+.registercontainer{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+#img1 {
+    width: 45%;
+    padding-left: 20px;
+    
+}
+
+/* LOGIN */
+.registercontainer{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+#img1 {
+    width: 45%;
+    padding-left: 20px;
+    
+}
+
+/* TRAINERS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.trainer-container{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 50px 0 50px ;
+    
+}
+
+.trainer-card{
+    width: 200px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    
+
+}
+.trainer-card img{
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+    border-radius: 40px;
+}
+.trainer-card h2{
+    margin: 8px;
+}
+
+
+/* COURSES */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ h1{
+    padding: 18px;
+}
+.courseContainer{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+.courseCard{
+    width: 250px;
+    border-radius: 18px;
+    box-shadow:  4px 4px 18px rgba(0, 0, 0, 0.2);
+    margin: 10px;
+}
+.courseCard img {
+    width: 250px;
+    height: 155px;
+    border-radius: 18px 18px 0 0 ;
+}
+.courseCard span{
+    border: 1px solid rgba(0, 0, 0, 0.341);
+    border-radius: 4px;
+    padding: 1px 2px 1px 2px ;
+    margin: 10px;
+    color: #666666;
+    font-size: small;
+    
+}
+.courseCard h3{
+    margin: 5px 0 5px 10px;
+}
+.courseCard p{
+    padding: 10px;
+}
+.messaged {
+    height: 66px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+.courseCard #message{
+    display: -webkit-box;           /* Use flexbox for handling multiple lines */
+  -webkit-box-orient: vertical;   /* Sets the box orientation to vertical */
+  -webkit-line-clamp: 3;  
+    text-overflow: ellipsis; 
+
+}
+.slick-dots{
+    visibility: hidden;
+}
+
+/* CONTACT US  */
+
+.Contactcontainer{
+    display: flex;
+    height: 100%;
+    justify-content: center;
+}
+
+.Contactcontainer .address{
+    width: 50%;
+    padding: 70px;   
+    background: repeating-linear-gradient(
+        45deg,
+        #002c3a 25px,
+        #013144 29px
+    );
+    background-color: #020ffa72;
+    color:whitesmoke;
+}
+
+.Contactcontainer .address h1{
+    padding-bottom:10px;
+    
+}
+.Contactcontainer .address h4{
+    color: white;
+    padding-top: 12px;
+
+}
+.Contactcontainer form{
+    align-items: center;
+}
+
+.contact-item i {
+    font-size: 24px;
+    color: #2a2b3f;
+    margin-top: 4px;
+}
+
+
+/* TESTIMONIAL */
+
+.testimonailContent{
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+}
+.title{
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+
+/* HOME COURSES */
+
+
+
+.HCContainer{
+    width: 100%;
+    height: 500px;
+    display: flex; 
+    margin-top: 50px;
+}
+
+.HCContainer .text{
+    width:25%;
+    margin-left: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.HCContainer .text h2{
+    font-size: xx-large;
+    margin-bottom: 20px;
+}
+.HCContainer .text p{
+    color:rgba(0, 0, 0, 0.592)
+}
+
+
+
+
+/* ADMIN LOGIN */
+.adminContainer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+/* CREATE COURSES */
+
+.createcontainer{
+    display: flex;
+    flex-direction: column;
+}
+
+/* VIEW COURSES */
+
+.viewCoursesContainer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.viewCourses{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#editcourse{
+    width: 40%;
+    height: 30px;
+    background-color:  beige;
+    border-radius: 8px;
+    margin: 5%;
+    font-size: medium;
+}
+#deletecourse{
+    width: 40%;
+    height: 30px;
+    background-color: rgba(255, 0, 0, 0.804);
+    border-radius: 8px;
+     margin: 5%;
+     font-size: medium;
+}
+#createCourse{
+    display: inline-block;
+    width: 15%;
+    height: 40px;
+    background-color: rgb(29, 121, 242);
+    font-size: large;
+    margin: 20px;
+    color: whitesmoke;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    align-self: self-end;
+    margin-right:10%;
+}
+
+
+
+/* EDIT COURSE  */
+
+.editeContainer{
+    display: flex;
+   flex-direction: column;
+ 
+}
+#viewCourse{
+    position: absolute;
+    width: 15%;
+    height: 40px;
+    background-color: rgb(29, 121, 242);
+    font-size: large;
+    margin: 20px;
+    color: whitesmoke;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    align-self: flex-end;
+    margin-right:10%;
+}

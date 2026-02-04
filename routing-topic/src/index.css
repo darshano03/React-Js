@@ -1,0 +1,30 @@
+nav {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menuBlock>ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    
+}
+.logo{
+    position: relative;
+    left: 20px;
+}
+.menuBlock ul li a {
+     color: black;
+     font-weight: bold;
+     text-decoration: none;
+
+}
+ul{
+ list-style-type: none;
+}
+

@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.registercontainer{
+    width: 100%;
+    display: flex;
+}
+.img1{
+    width: 50%;
+}
+.form1 {
+    margin: auto ;
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.form1 h1 ,h2 {
+    align-self: center;
+    color:rgba(0, 0, 0, 0.775);
+}
+
+.navcont1{
+    position: relative;
+    max-height: 75px;
+    line-height: 75px;
+    display: flex;
+    align-items: center;
+    
+}
+.navcont1 input{
+    position: relative;
+    width: 523px;
+    height: 75px;
+    padding: 8px;
+    margin: 8px;
+    border: 1px solid black;
+    font-size: 1rem;
+    border-radius: 5px;
+    padding-left:20px ;
+    outline: none;
+    font-size: 1.2em;
+    line-height: 75px;
+    z-index: 111;
+    background:transparent;
+    color: transparent;
+}
+.label1{
+    position: absolute;
+    font-size: 2.2em;
+    color: rgba(0, 0, 0, 0.67);
+    margin: 0 36px;
+    transition: .5s ease;
+    background-color: white
+}
+.navcont1 input:focus,input:valid{
+    border: 1px solid blue;
+    color: black;
+}
+
+
+.navcont1 input:focus+.label1,input:valid+.label1{
+    height: 10px;
+    line-height: 10px;
+    transform: translate(-50px,-24px) scale(.45);
+    z-index: 111111;
+   
+}
+
+.form1 button{
+    width: 523px;
+    height: 65px;
+    padding: 10px;
+    margin: 15px 10px 8px 8px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    background-color: rgb(29, 121, 242);
+    color: aliceblue;
+    cursor: pointer;
+}
+.navcont1 button:hover{
+    background-color: rgb(29, 121, 242,0.9);
+}
+
+.form1 textarea{
+    width: 523px;
+    height: 150px;
+    padding: 8px;
+    margin: 8px;
+    border: 1px solid black;
+    font-size: 1rem;
+    border-radius: 5px;
+    padding-left:20px ;
+}
+
+
+

@@ -1,0 +1,309 @@
+{
+  "register": [
+    {
+      "id": "3d6c",
+      "usrename": "",
+      "phoneno": "9606759416",
+      "email": "odarshan@gmail.com",
+      "password": "12345",
+      "username": "Darshan O"
+    },
+    {
+      "id": "3048",
+      "username": "",
+      "phone": "",
+      "email": "",
+      "massage": ""
+    },
+    {
+      "id": "835c",
+      "username": "",
+      "phone": "",
+      "email": "",
+      "massage": ""
+    }
+  ],
+  "Trainers": [
+    {
+      "id": "1",
+      "trainerName": "Prajwal",
+      "experience": "3 Years",
+      "subject": "MERN Stack",
+      "image": "https://avatars.githubusercontent.com/u/160094074?v=4"
+    },
+    {
+      "id": "2",
+      "trainerName": "Jeevith",
+      "experience": "3 Years",
+      "subject": "Java Full Stack",
+      "image": "https://avatars.githubusercontent.com/u/102320065?v=4"
+    },
+    {
+      "id": "3",
+      "trainerName": "Mohith",
+      "experience": "3 Years",
+      "subject": "Python",
+      "image": "https://avatars.githubusercontent.com/u/160094074?v=4"
+    },
+    {
+      "id": "4",
+      "trainerName": "Balaji",
+      "experience": "3 Years",
+      "subject": "Java Full Stack",
+      "image": "https://avatars.githubusercontent.com/u/102320065?v=4"
+    },
+    {
+      "id": "5",
+      "trainerName": "Likith",
+      "experience": "3 Years",
+      "subject": "Testing",
+      "image": "https://avatars.githubusercontent.com/u/160094074?v=4"
+    },
+    {
+      "id": "1",
+      "trainerName": "Prajwal",
+      "experience": "3 Years",
+      "subject": "MERN Stack",
+      "image": "https://avatars.githubusercontent.com/u/160094074?v=4"
+    },
+    {
+      "id": "2",
+      "trainerName": "Jeevith",
+      "experience": "3 Years",
+      "subject": "Java Full Stack",
+      "image": "https://avatars.githubusercontent.com/u/102320065?v=4"
+    },
+    {
+      "id": "3",
+      "trainerName": "Mohith",
+      "experience": "3 Years",
+      "subject": "Python",
+      "image": "https://avatars.githubusercontent.com/u/160094074?v=4"
+    },
+    {
+      "id": "4",
+      "trainerName": "Balaji",
+      "experience": "3 Years",
+      "subject": "Java Full Stack",
+      "image": "https://avatars.githubusercontent.com/u/102320065?v=4"
+    },
+    {
+      "id": "5",
+      "trainerName": "Likith",
+      "experience": "3 Years",
+      "subject": "Testing",
+      "image": "https://avatars.githubusercontent.com/u/160094074?v=4"
+    },
+    {
+      "id": "6",
+      "trainerName": "Ashish Kumar",
+      "experience": "3 Years",
+      "subject": "DevOps",
+      "image": "https://avatars.githubusercontent.com/u/102320065?v=4"
+    }
+  ],
+  "content": [],
+  "courses": [
+    {
+      "id": "903f",
+      "courseid": "1",
+      "coursename": "Java ",
+      "courseimage": "https://www.milesweb.com/blog/wp-content/uploads/2025/07/free-java-ide.png",
+      "startdate": "2026-01-01",
+      "courseduration": "6",
+      "trainer": "Abhilash b",
+      "rating": 4.6,
+      "message": "Master core Java concepts, OOPs, collections, and real-world application development."
+    },
+    {
+      "id": "3c4d",
+      "courseid": "2",
+      "coursename": "Python ",
+      "courseimage": "https://webandcrafts.com/_next/image?url=https%3A%2F%2Fadmin.wac.co%2Fuploads%2Fblog_05_cc7c2fe37f.png&w=4500&q=90",
+      "startdate": "2025-12-26",
+      "courseduration": "6",
+      "trainer": "Afnan",
+      "rating": 4.7,
+      "message": "Learn Python from basics to advanced with hands-on projects and problem solving."
+    },
+    {
+      "id": "a102",
+      "courseid": "3",
+      "coursename": "React JS",
+      "courseimage": "https://wp-api.nurelm.com/wp-content/uploads/2019/05/featured-hand-react-1800x1040.jpg",
+      "startdate": "2026-03-10",
+      "courseduration": "4",
+      "trainer": "Sneha Patel",
+      "rating": 4.8,
+      "message": "Build modern, fast, and scalable web applications using React and hooks."
+    },
+    {
+      "id": "a103",
+      "courseid": "4",
+      "coursename": "Node JS",
+      "courseimage": "https://graffersid.com/wp-content/uploads/2024/07/FEATRED-IMAGE_-What-is-Node-JS-used-for.png",
+      "startdate": "2026-01-15",
+      "courseduration": "3",
+      "trainer": "Arjun Mehta",
+      "rating": 4.5,
+      "message": "Create powerful backend APIs using Node.js, Express, and MongoDB."
+    },
+    {
+      "id": "a104",
+      "courseid": "5",
+      "coursename": "Angular",
+      "courseimage": "https://stream-blog-v2.imgix.net/blog/wp-content/uploads/f9547f9b9ba2dfa409118a00d2b7691d/Angular.png?auto=format&auto=compress",
+      "startdate": "2026-04-01",
+      "courseduration": "5",
+      "trainer": "Neha Verma",
+      "rating": 4.4,
+      "message": "Develop enterprise-level applications with Angular and TypeScript."
+    },
+    {
+      "id": "a105",
+      "courseid": "6",
+      "coursename": "Full Stack Web Development",
+      "courseimage": "https://wcs.uwo.ca/upload/CE0060b.png",
+      "startdate": "2026-05-01",
+      "courseduration": "8",
+      "trainer": "Rohit Kumar",
+      "rating": 4.9,
+      "message": "Become a full-stack developer with frontend, backend, database, and deployment skills."
+    },
+    {
+      "id": "a106",
+      "courseid": "7",
+      "coursename": "Data Science",
+      "courseimage": "https://www.dasca.org/Content/images/main/data-science-tools-img.jpg",
+      "startdate": "2026-02-20",
+      "courseduration": "6",
+      "trainer": "Pooja Singh",
+      "rating": 4.7,
+      "message": "Analyze data, build models, and gain insights using Python and statistics."
+    },
+    {
+      "id": "a107",
+      "courseid": "8",
+      "coursename": "Machine Learning",
+      "courseimage": "https://statics.cdn.200lab.io/2024/10/machine-learning-la-gi.jpeg",
+      "startdate": "2026-06-01",
+      "courseduration": "6",
+      "trainer": "Amit Joshi",
+      "rating": 4.8,
+      "message": "Learn ML algorithms, model training, and real-world AI use cases."
+    },
+    {
+      "id": "a108",
+      "courseid": "9",
+      "coursename": "DevOps",
+      "courseimage": "https://assets.techrepublic.com/uploads/2023/03/Figure.B.DevOps-770x462.jpeg",
+      "startdate": "2026-03-01",
+      "courseduration": "4",
+      "trainer": "Karan Malhotra",
+      "rating": 4.6,
+      "message": "Automate deployments and manage infrastructure using DevOps tools."
+    },
+    {
+      "id": "a109",
+      "courseid": "10",
+      "coursename": "Cloud Computing",
+      "courseimage": "https://cdn.prod.website-files.com/643d2eea03135260bdaca209/6585cea39ae01230757b9f31_QuantumCloud.webp",
+      "startdate": "2026-07-01",
+      "courseduration": "5",
+      "trainer": "Anjali Rao",
+      "rating": 4.5,
+      "message": "Learn cloud services, deployment models, and real-world cloud solutions."
+    },
+    {
+      "id": "a110",
+      "courseid": "11",
+      "coursename": "Cyber Security",
+      "courseimage": "https://eu-images.contentstack.com/v3/assets/blt69509c9116440be8/blt8ffb90a2f64bacfa/6776f4544b281ca5e2bc465a/cybersecurity_NicoElNino-AlamyStockPhoto.jpg?disable=upscale&width=1200&height=630&fit=crop",
+      "startdate": "2026-08-01",
+      "courseduration": "4",
+      "trainer": "Vikram Singh",
+      "rating": 4.7,
+      "message": "Protect systems and networks with ethical hacking and security fundamentals."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "5",
+      "name": "Ava Martinez",
+      "testimonial": "Very user-friendly and well designed. Every feature worked perfectly, and the support team answered all my questions quickly.",
+      "rating": 5,
+      "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?crop=faces&fit=crop&w=200&h=200"
+    },
+    {
+      "id": "6",
+      "name": "William Anderson",
+      "testimonial": "Fast delivery, excellent communication, and highly professional service. I am extremely satisfied with the overall experience provided.",
+      "rating": 4,
+      "image": "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?crop=faces&fit=crop&w=200&h=200"
+    },
+    {
+      "id": "1",
+      "name": "Liam Smith",
+      "testimonial": "I had an amazing experience! The team was attentive, professional, and delivered exactly what I needed on time.",
+      "rating": 3,
+      "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?crop=faces&fit=crop&w=200&h=200"
+    },
+    {
+      "id": "2",
+      "name": "Emma Johnson",
+      "testimonial": "The service was exceptional! Every step was smooth, and the team made sure I was fully satisfied throughout.",
+      "rating": 5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRGYeObL6cqaWvs12qcz22aHPSR7mIXHpofg&s"
+    },
+    {
+      "id": "3",
+      "name": "Olivia Brown",
+      "testimonial": "Customer support was incredibly helpful, responding quickly and guiding me through every step of the process flawlessly.",
+      "rating": 5,
+      "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=faces&fit=crop&w=200&h=200"
+    },
+    {
+      "id": "7",
+      "name": "Sophia Taylor",
+      "testimonial": "I would definitely use this service again! Everything went smoothly, and the team made sure I was happy throughout.",
+      "rating": 5,
+      "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=faces&fit=crop&w=200&h=200"
+    },
+    {
+      "id": "8",
+      "name": "James Thomas",
+      "testimonial": "Everything worked perfectly from start to finish. The team was professional, friendly, and always ready to help whenever needed.",
+      "rating": 4,
+      "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?crop=faces&fit=crop&w=200&h=200"
+    },
+    {
+      "id": "9",
+      "name": "Isabella Moore",
+      "testimonial": "Clean design, smooth interface, and outstanding performance. The experience exceeded my expectations and made using the service very easy.",
+      "rating": 5,
+      "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?crop=faces&fit=crop&w=200&h=200"
+    },
+    {
+      "id": "10",
+      "name": "Benjamin Lee",
+      "testimonial": "One of the best services I’ve used. Professional, reliable, and efficient, making the entire process simple and stress-free.",
+      "rating": 3,
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=faces&fit=crop&w=200&h=200"
+    },
+    {
+      "id": "4",
+      "name": "Noah Wilson",
+      "testimonial": "The quality of service far exceeded my expectations, and the team ensured a seamless, stress-free experience from start to finish.",
+      "rating": 2,
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=faces&fit=crop&w=200&h=200"
+    }
+  ],
+  "admin": [
+    {
+      "email": "odarshan@gmail.com",
+      "password": "12345",
+      "username": "Darshan",
+      "id": "d619"
+    }
+  ]
+}

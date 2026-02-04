@@ -1,0 +1,236 @@
+
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Libertinus+Keyboard&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Spartan',sans-serif;
+}
+
+h1 {
+    font-size: 50px;
+    line-height: 64px;
+    color: #222;
+    font-weight: 700;
+
+}
+
+h2 {
+    font-size: 46px;
+    line-height: 58px;
+    color: #222;
+    font-weight: 600;
+    
+}
+
+h3 {
+    font-size: 38px;
+    line-height: 48px;
+    color: #222;
+    font-weight: 600;
+    
+}
+
+h4 {
+    font-size: 30px;
+    line-height: 38px;
+    color: #222;
+    font-weight: 500;
+}
+
+h5 {
+    font-size: 24px;
+    line-height: 32px;
+    color: #222;
+    font-weight: 500;
+}
+
+h6 {
+    font-size: 18px;
+    line-height: 26px;
+    color: #222;
+    font-weight: 500;
+}
+
+p{
+    font-size: 16px;
+    color: #222222a7;
+}
+
+
+/* NAVBAR */
+
+.navcontainer{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 80px;
+    background-color: whitesmoke;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.648);
+}
+/* .navcontainer .logo{
+    height: 100%;
+    width: 20%;
+    position: relative;
+    background-color: transparent;
+    background-image: url('https://img.myloview.com/stickers/stylish-handsome-man-in-fashion-clothes-fashion-man-hand-drawn-male-model-sketch-vector-illustration-700-192455790.jpg');
+    background-size: cover;
+    background-position: 25px -18px;
+    background-repeat: no-repeat;
+}
+.navcontainer h1{
+    position: absolute;
+    font-size: 40px;
+    color: white;
+    border-radius: 0 0 12px 0;
+    background-color:black;
+} */
+
+.navcontainer .logo img {
+    height: 100%;
+    border-radius: 0 0 12px 0;
+    object-fit: cover;
+}
+.menuBlock ol {
+    display: flex;
+    align-items: center;
+    
+}
+.menuBlock li{
+
+    list-style: none;
+   
+}
+.menuBlock li a ,li{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.795);
+    padding: 30px 20px;
+    
+}
+.menuBlock a{
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.795);
+}
+.menuBlock li:hover a{
+    color: #cd0000;
+}
+.menuBlock li:hover{
+    color: #cd0000;
+    cursor: pointer;
+}
+
+
+ /* FOOTER */
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.footerContainer{
+    height: 250px;
+    width: 100%;
+    background-color: #cd0000;
+    bottom: 0;
+    left: 0;
+    margin-top:50px ;
+    display: flex;
+    align-items: end;
+}
+
+.footerContainer .main{
+    height: 100px;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background-color:rgb(74, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#fname{
+    margin-left:30px;
+    width: 50%;
+    color: white;
+}
+#fname h1{
+    display: inline-block;
+    padding: 8px;
+    color: white;
+}
+#fname p{
+    padding-left: 12px;
+    color: white;
+}
+.main .SocialMediaLinks{
+    width: 40%;
+    display: inline-block;
+}
+.main .SocialMediaLinks ul{
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    padding-right: 120px;
+}
+.main .SocialMediaLinks ul li {
+    padding: 10px;
+    font-size: xx-large;
+}
+
+
+
+
+
+
+
+.swiper-wrapper {
+  transition-timing-function: ease-in-out;
+  transition-duration: 3s ;
+}
+
+
+
+
+/* Product */
+.productContainer{
+    width: 100%;
+    margin-top: 40px;
+}
+.productcont{
+    display: grid;
+    grid-template-columns: repeat(6,16%);
+    grid-auto-rows: auto;
+    align-items: start;
+    justify-content: space-around;
+}
+
+.productcard{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.productcard img{
+    height: 85%;
+    padding: 5px 0;
+    object-fit: cover;
+}
+.productcard p{
+    height: 5%;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.productcard h6{
+    padding: 2.5px;
+    height: 5%;
+}

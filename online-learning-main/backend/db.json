@@ -1,0 +1,45 @@
+{
+  "register": [
+    {
+      "id": "b1b3",
+      "username": "Prajwal",
+      "phone": "9874563210",
+      "email": "p@gmail.com",
+      "password": "123",
+      "age": "25"
+    },
+    {
+      "id": "75fe",
+      "username": "Balaji",
+      "phone": "9876543212",
+      "email": "balaji@gmail.com",
+      "password": "12345",
+      "age": "23"
+    }
+  ],
+  "contact": [
+    {
+      "id": "4fbe",
+      "name": "Chintu",
+      "email": "chintu@gmail.com",
+      "phone": "9874563210",
+      "message": "Hai bro had hu lunch ,bye bye c u later "
+    },
+    {
+      "id": "e9ed",
+      "name": "Chintu",
+      "email": "chintu@gmail.com",
+      "phone": "9874563210",
+      "message": "Hai bro"
+    }
+  ],
+  "courses": [
+    {
+      "id": "f39b",
+      "courseName": "Software Testing",
+      "duration": "8 Months",
+      "trainerName": "Abhilash Sir",
+      "startDate": "2026-01-05"
+    }
+  ]
+}

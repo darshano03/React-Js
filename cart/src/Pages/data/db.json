@@ -1,0 +1,293 @@
+{
+  "HeroImage": [
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/banners/a261c615-9783-4f81-a18d-d4f654b92fb4/1766563913.jpeg?w=90",
+      "id": "93f6"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/banners/c8a56676-4deb-4b3d-8e6e-f3006f48de3a/1766563852.jpeg?w=90",
+      "id": "9941"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/banners/c0ea1377-b098-4d54-9b02-a1f500b33400/1766564143.jpeg?w=90",
+      "id": "d7fd"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/banners/43a89432-c632-421b-ab08-099869b84fce/1766564000.jpeg?w=90",
+      "id": "20be"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/banners/82e7eae2-d230-4c96-a0c1-2f2571a7b39d/1766563811.jpeg?w=90",
+      "id": "8d51"
+    }
+  ],
+  "categories": [
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/bb114655-fbb1-42cf-af53-cce30839939a/1765801295.jpeg?w=90",
+      "text": "",
+      "id": "4a06"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/aaef3c11-531f-4996-bfdc-779c33ff0cec/1766473830.jpeg?w=90",
+      "text": "SHIRTS",
+      "id": "9318"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/4c91b6ae-4117-4aac-a97b-78ef219325ee/1766473893.jpeg?w=90",
+      "text": "TROUSERS",
+      "id": "f601"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/59d59218-a414-4995-94c8-4aa61aae9ae0/1766473939.jpeg?w=90",
+      "text": "JEANS",
+      "id": "8491"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/05ff84a0-75e0-429b-8844-b20adf643238/1763450419.jpeg?w=90",
+      "text": "",
+      "id": "a763"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/aebdc03f-f280-4cf9-8a80-12a648b2025a/1766473966.jpeg?w=90",
+      "text": "POLOS",
+      "id": "77af"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/53ece380-0abd-475a-a657-3ac6e6516612/1766474001.jpeg?w=90",
+      "text": "WINTERWEAR",
+      "id": "4e36"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/5c73744e-195f-4684-9608-578cd363d2bc/1765200722.jpeg?w=90",
+      "text": "HOLIDAY FITS",
+      "id": "1435"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/b83959e3-074a-409f-a033-e56e2781ab73/1766475976.jpeg?w=90",
+      "text": "ESSENTIALS",
+      "id": "14cd"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/447b0673-8e29-426f-a436-1ccebd355f09/1766474460.jpeg?w=90",
+      "text": "FOOTWEAR",
+      "id": "a73f"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/9d62e211-00c9-4b34-9180-28365f3454be/1766474556.jpeg?w=90",
+      "text": "PLUS SIZE",
+      "id": "6ea9"
+    },
+    {
+      "url": "https://d2d5n4ft74bagm.cloudfront.net/media/featured-category/82ef231a-2c8d-4b47-a596-a5fcd452750b/1763450493.jpeg?w=90",
+      "text": "",
+      "id": "56b7"
+    }
+  ],
+  "Products": [
+    {
+      "title": "Lining Maroon Shirt",
+      "price": "₹999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/products/Snitch_Feb3rd_22_3994.jpg?v=1764661072&quality=80",
+      "category": "shirts",
+      "id": "2fd3"
+    },
+    {
+      "title": "Clyster Off-White Overshirt",
+      "price": "₹999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4MSS2623-02-M39.jpg?v=1703681512&quality=80",
+      "category": "shirts",
+      "id": "6389"
+    },
+    {
+      "title": "Armor Light Brown Checks Shirt",
+      "price": "₹1039",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/1_a639fde1-6d5e-4986-afdd-c4494c9c2df1.jpg?v=1747045196&quality=80",
+      "category": "shirts",
+      "id": "65a5"
+    },
+    {
+      "title": "Double Pocket Flannel Plaid Overshirt",
+      "price": "₹1399",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4mos1051-02_1.jpg?v=1765815152&quality=80",
+      "category": "shirts",
+      "id": "a714"
+    },
+    {
+      "title": "Overflap Elephant Grey Overshirt",
+      "price": "₹999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4MSS2624-03-M44.jpg?v=1703238215&quality=80",
+      "category": "shirts",
+      "id": "d470"
+    },
+    {
+      "title": "Slim Fit Stretch Stripes Shirt",
+      "price": "₹1399",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4mss4515-01_1.jpg?v=1766508958&quality=80",
+      "category": "shirts",
+      "id": "3a09"
+    },
+    {
+      "title": "Madrigo Lilac Shirt",
+      "price": "₹1219",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4MSS2513-04-M38.jpg?v=1711023832&quality=80",
+      "category": "shirts",
+      "id": "381c"
+    },
+    {
+      "title": "Double Pocket Flannel Plaid Overshirt",
+      "price": "₹1399",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4mos1052-01_1.jpg?v=1765815153&quality=80",
+      "category": "shirts",
+      "id": "ce41"
+    },
+    {
+      "title": "Brilliance Lavender Shirt",
+      "price": "₹999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/NOTAG-005-M7562.jpg?v=1685519679&quality=80",
+      "category": "shirts",
+      "id": "8b21"
+    },
+    {
+      "title": "Overflap Ash Grey Overshirt",
+      "price": "₹999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4MSS2624-02-M46.jpg?v=1759482222&quality=80",
+      "category": "shirts",
+      "id": "5d21"
+    },
+    {
+      "title": "Black Slim Fit Stretch Trousers",
+      "price": "₹1499",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/6fb7de0fb0a42fa4c6ae07772e67f8b4.jpg?v=1730896548&quality=80",
+      "category": "trousers",
+      "id": "560c"
+    },
+    {
+      "title": "Regular Fit Stretch Trousers",
+      "price": "₹1999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4msr5405-01_1.jpg?v=1765907128&quality=80",
+      "category": "trousers",
+      "id": "98b0"
+    },
+    {
+      "title": "Comfortrend Grey Pant",
+      "price": "₹1129",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4MSC4015-06-325.jpg?v=1714555608&quality=80",
+      "category": "trousers",
+      "id": "3df0"
+    },
+    {
+      "title": "Regular Fit Stretch Trousers",
+      "price": "₹1999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4msr5405-02_1.jpg?v=1765907130&quality=80",
+      "category": "trousers",
+      "id": "4c27"
+    },
+    {
+      "title": "Black Solid Regular Fit Trousers",
+      "price": "₹1499",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4msr5284-07_4.jpg?v=1742802820&quality=80",
+      "category": "trousers",
+      "id": "d8c1"
+    },
+    {
+      "title": "Regular Fit Stretch Trousers",
+      "price": "₹1999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4msr5405-03_1.jpg?v=1765907132&quality=80",
+      "category": "trousers",
+      "id": "2896"
+    },
+    {
+      "title": "Comfortrend Beige Pant",
+      "price": "₹1129",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4MSC4015-05-3233.jpg?v=1714555511&quality=80",
+      "category": "trousers",
+      "id": "ed5e"
+    },
+    {
+      "title": "Relaxed Fit Grey Trousers",
+      "price": "₹1899",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4msr5304-01_1.jpg?v=1765815206&quality=80",
+      "category": "trousers",
+      "id": "250f"
+    },
+    {
+      "category": "shoes",
+      "title": "Aero Cream and Green Sneakers",
+      "price": "₹2049",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/sh0169-04-43-2.jpg?v=1763722850&quality=80",
+      "id": "1f75"
+    },
+    {
+      "category": "shoes",
+      "title": "Classic Chelsea Boots",
+      "price": "₹2499",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/2_89448007-53e2-472c-a66a-e1d2ad16716b.jpg?v=1761285220&quality=80",
+      "id": "a410"
+    },
+    {
+      "category": "shoes",
+      "title": "Aero Cream and Mustard Sneakers",
+      "price": "₹2049",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/sh0169-02-43-1.jpg?v=1763717651&quality=80",
+      "id": "6c07"
+    },
+    {
+      "category": "shoes",
+      "title": "White Textured Sneakers",
+      "price": "₹1519",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/SH0140-02-42-9-Recovered-Recovered.jpg?v=1740962793&quality=80",
+      "id": "774f"
+    },
+    {
+      "category": "shoes",
+      "title": "Aero Black Sneakers",
+      "price": "₹2049",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/sh0169-03-1.jpg?v=1762254453&quality=80",
+      "id": "0e0a"
+    },
+    {
+      "category": "shoes",
+      "title": "Black Fisherman's Vegan Leather Sandals",
+      "price": "₹1549",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4_c419f70c-464f-47e3-bef0-f7009b88dd3e.jpg?v=1762238559&quality=80",
+      "id": "7ccf"
+    },
+    {
+      "category": "shoes",
+      "title": "White Solid Slippers",
+      "price": "₹1969",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/SH0154-03-425copy.jpg?v=1740966383&quality=80",
+      "id": "1805"
+    },
+    {
+      "category": "shoes",
+      "title": "Aero White and Blue Sneakers",
+      "price": "₹2049",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/sh0169-01-43_1_a8fe9792-8ac5-4430-8e0a-721b7a8b516a.jpg?v=1762319986&quality=80",
+      "id": "764f"
+    },
+    {
+      "category": "shoes",
+      "title": "Orbit v1 Blue Colourblock Sneakers",
+      "price": "₹1999",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/2_62d047f4-37a7-4e79-a39a-9eaa442655b7.jpg?v=1761285203&quality=80",
+      "id": "30f9"
+    },
+    {
+      "category": "shoes",
+      "title": "Chunky Black Penny Loafers",
+      "price": "₹2099",
+      "image": "https://cdn.shopify.com/s/files/1/0420/7073/7058/files/sh0175-01_1_82312cf9-f96e-48c1-b7dd-71f218f16f4b.jpg?v=1761197286&quality=80",
+      "id": "4101"
+    }
+  ],
+  "register": [
+    {
+      "id": "4115",
+      "username": "darshan",
+      "phoneno": "7795389345",
+      "password": "darshan",
+      "email": "darshan@gmail"
+    }
+  ]
+}

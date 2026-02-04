@@ -1,0 +1,390 @@
+<!-- introduction to js
+single page Application b/w mpa
+features of reactjs
+virtual dom v/s real dom
+JSX
+componenst
+props
+states
+hoc
+context API
+useEffect
+forms in reactjs
+refs
+axios
+router
+project
+---------------------------------
+ES-6 features
+modules
+let 
+const 
+arrow function
+promises
+async and await
+destructure
+rest pa
+-----------------------------------
+library v/s framework
+set of predefined codes is called is library
+collection of libraries is called framwork
+-------------------------------------
+jquary and (spring / higher net)
+-----------------------------------
+REACTJS
+it is a js library used to built spa
+spa
+----------------
+having one html file.
+rendering time is less.
+request will continue from where it has been stoped.
+ex map,gmail,youtube
+
+mpa
+---------
+having multipal html file.
+rendering time is more.
+request will start from the start(0ms)
+ex:w3school etc
+
+
+================================
+history of react js
+2011-jorden walk (facebook)   used in instagram -2012 
+opensource lang  in 2013.
+
+the process of comparing virtual dom and real dom is called as reconucialiation
+to achive reconucialiation process we are using a algorithim we use diffing
+
+patching the process of updating missing node
+
+virtual dom it is copy of real dom.
+
+installation of react application 
+method 1.cli
+2.creat.react
+
+
+npm create vite@latest
+
+npm run dev
+
+project folder stucture 
+---------------------------
+my-first-app
+  node modules
+  public
+  src 
+    main.jsx (root element/root file)
+    app.jsx (top parent component)
+    global.css(css)
+  index.html (entry point )
+  package.json
+  package-lock.json
+
+
+
+
+  create a new src file
+  add main.jsx
+     the add import React from "react";(react is a internal lybary which is responsible for state  components and handaling event in react)
+
+     components in react js 
+     -----------------------
+components are the core building block of ui.
+components are nothing but a page with an extention of .jsx .
+components are divided in to multipal pages .
+components are reusable.
+to achive the reuseable of the component we use export 
+
+rules of component 
+-------------------
+starts with upper case.  (Logo.jsx , Menu.jsx , App.jsx)
+we can import components in 2 ways
+  paired tag(<App></App)     and     self closing tag(<App/>)
+
+
+types of components 
+------------------------  
+ class based components (cbc)   it is also know as state full components
+   note : we have state object in class based so it is called as full component
+ syntax of csc    (shortkey  rcc)
+--------------
+ export default  class app extents component {
+      render(){
+      return(
+            <h1>hello</h1>
+        )
+    }
+} 
+   
+
+function base components : it is also know as state less components.
+ note: we dont have state base component so we called  as state less
+ 
+ function App(){
+ return (
+        <h1>App</h1>
+        )
+      }
+  export default App
+  
+  
+  (arrow function)cd 
+  let App = ()=>{
+  return (
+          <h1>App</h1>
+          )
+      }
+  export default App
+  
+  
+  react fragments :
+  1.JSX always returns one elements.
+  2.if we want to return multiple elements we need to enclose in one elements.
+  3.parent elements can be any element
+  4.to achive the exist elements we need to go for react fragments
+  5.we can use fregment keyword or empty fragment
+
+props
+it is a js object
+props are used to transfer the data from one components to another component / parent component to child components.
+default props are avalible in class based component and function based components
+props are immutable in nature.
+props are like attributes.
+
+
+if you r passing any kind of data except string we need to enclose in {}
+
+props children
+--------------
+it is used to transfer jsx elements from parent comp to child comp (<h1> tag ,p tag)
+it is a away of sending jsx elements from the parent component to child component.
+if we dont pass any children , in props we will have only pass information .
+if we pass any children ,in props default  a key will be created as children and all jsx elements store in this.
+
+default props:
+--------------
+generally props are used to share information b/w components and it helps to component reusability by passing different props.
+what if a component war made with some prop data and that prop was not present,
+so ,we are able to decide what if the prop are not present .
+now tha solution is passing defalut props .
+if the data has not been not sent then the component will consider this dta.
+the defaultPrpos is a react property that allows you to set default values for props object 
+
+states 
+it is a js object 
+it is used to store the data and update the data in components level 
+states are mutable in nature
+it is only available in class based component 
+we can define states in 2 ways 
+ 1. constructor 
+
+  export default class State_CBC extends Component{
+//     constructor(){
+//         super();
+//         this.data={
+//             username:"darshan",
+//             age:22
+//         }
+//     }
+//     render(){
+//         return(
+//             <>
+//             <h1>my name is {this.data.username} age is {this.data.age}</h1>
+//             </>
+//         )
+//     }
+
+  2.using state object
+
+  export default class State_CBC extends Component{
+    render(){
+         this.data={
+            username:"darshan",
+            age:22
+        }
+        return(
+            <>
+            <h1>my name is {this.data.username} age is {this.data.age}</h1>
+            </>
+        )
+    }
+}
+
+
+it can hold 2 values (null and object)
+
+hook are used to utilised the feature that are avilable in class based components in function based component into an function based components
+hooks are always starts with the keyword called "use"
+ex: useState(),useRef(),usecontest(),
+    advanced hooks - useMemo() ,useCallback(), useParam
+
+syntax of useState() :
+ let[state,setState]=useState("hello") 
+ 
+
+
+
+in react we can add css in 3 ways
+ 1.inline
+ 2.global
+ 3.module
+
+
+
+props Drilling
+---------------
+ sending the nothing but sending the data from parent component to child component to grand-child component
+
+ Context Api
+----------
+ sending the data from parent component to grand child comp without taking the help of chid comp.
+step:
+ we have to create context api
+    createContext
+// proprs drilling data from one compomnet to another compomnet or sending from parent to child compomentt to child to grandchild and  grandchild to greatgrandChild to great great grandchild
+
+Context API / useContext() Hook
+Explanation:
+
+Basically, props drilling is a process of sending the data from one component to another component and so on.
+
+What if we have 1000’s of components?
+
+So to rectify this problem, Context API came into the picture.
+
+It will directly send the data without help of intermediate components.
+Steps to Use Context API:
+Step 1: Create Context
+
+Use the createContext() method.
+
+This creates a context object that can be used to provide and consume values.
+
+import { createContext } from "react";
+
+Step 2: Provider
+
+Use <ContextName.Provider></ContextName.Provider> component.
+
+Wrap all child components which need access to the data.
+
+ in between Data must be passed using the value prop (Mandatory).
+
+All wrapped children, grandchildren, etc. can consume this data.
+
+Example:
+
+<ContextName.Provider value={data}>
+  <Component />
+</ContextName.Provider>
+
+Step 3: Consumer/useContext() hook
+Option 1: Using Context Consumer Component
+
+Use <ContextName.Consumer>.
+
+Requires a function as a child.
+
+The passed data becomes available as a parameter. 
+
+<ContextName.Consumer>
+  {(data) => <h1>{data}</h1>}
+</ContextName.Consumer>
+
+shortkey
+--------
+imr = import react from react
+imrd = import reactDOM from react-dom/clint
+rcc = to get cbc
+rafc = to get function base comp
+
+
+refs 
+ refs are refrence they are the inbuilt object in react  js
+ it is used to target the element in the dom tree
+ by default they are avilable in cbc
+ to use the ref feature in function based compomnent we need to use hook (useRef())  
+ by default ref are having key and value pair { current : undefined }
+ ** we should not use ref overtime 
+
+ practical use of ref 
+----------------------
+ in media tag 
+ in form handeling 
+ in animation 
+ 
+
+ forms in react js 
+ ------------------
+ it is used to collect the user imformation we can handel form in 2 ways
+   uncontrolled forms 
+   controlled forms
+   
+Form handling in React-
+> Uncontrolled Forms
+> Controlled Forms
+Uncontrolled Forms -
+> It is a form where it is created using reference concept.
+> In Function Based Component we use "useRef" to create uncontrolled forms.
+> This forms are completely handled by DOM itself.
+> Suppose if we wanted to take any data from user first the data will be taken by DOM and then
+we will be taking the data from DOM.
+Controlled Forms -
+> These forms are created using States in React.
+> In Function Based Component we use "useState" to create controlled forms.
+> These forms are completely handled by developers where we will be taking the data directly
+from the users by using "onChange" event.
+
+
+use effect is a hook is used to handle the side effect 
+
+ex : useEffect(()=>{                  })    // 
+
+
+
+axios  is used to get the data to get the data from 
+it is an external library to install (npm install axios)
+
+axios is a promise based http library that helpy to communicate with servers or api over internet 
+here it automaticaly convert json with out extra code
+
+in axios we have 4 methods
+axios.get()  (used to get the data )
+axios.post()  (used to post the data)
+axios.delete() (delete data)
+axios.put()  (update the data)
+
+
+router in react js allows u to navigate b/w with diff pages with in a application 
+it manages the url in your application 
+we have 2 differ virson before 16 version and after 16 version 
+
+<browserRouter>
+  <Routes>
+    <Route>
+
+to use router (npm install react-router-dom@latest)
+
+
+
+
+cd src/Pages/data
+npx json-server@0.17.4 --watch db.json --port 3000
+npm install tailwindcss @tailwindcss/vite
+npm run build (for dist file to deploy)
+linnting problem (waring)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>   
+</body>
+<script src="object.js" type="module"></script>
+</html>

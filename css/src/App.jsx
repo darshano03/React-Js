@@ -1,0 +1,12 @@
+import React, { Component } from 'react'
+import { Task1 } from './Task1'
+
+export default class App extends Component {
+  render() {
+    return (
+      <>
+      <Task1/>
+      </>
+    )
+  }
+}
